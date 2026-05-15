@@ -1,0 +1,13 @@
+..\..\output\heap_4.o: ..\..\freertos\port\heap_4.c
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\heap_4.o: ..\..\freertos\inc\Freertos.h
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\heap_4.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\heap_4.o: ..\..\freertos\FreeRTOSConfig.h
+..\..\output\heap_4.o: ..\..\freertos\inc\projdefs.h
+..\..\output\heap_4.o: ..\..\freertos\inc\portable.h
+..\..\output\heap_4.o: ..\..\freertos\inc\deprecated_definitions.h
+..\..\output\heap_4.o: ..\..\freertos\port\portmacro.h
+..\..\output\heap_4.o: ..\..\freertos\inc\mpu_wrappers.h
+..\..\output\heap_4.o: ..\..\freertos\inc\task.h
+..\..\output\heap_4.o: ..\..\freertos\inc\list.h

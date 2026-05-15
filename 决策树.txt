@@ -1,0 +1,8 @@
+1、安装sklearn
+https://www.runoob.com/sklearn/sklearn-install.html
+pip install scikit-learn
+pip install pandas
+1、需要修改ADC，打印printf("%d,%d\r\n", Data.light, !HAL_GPIO_ReadPin(GPIOE, GPIO_PIN_0));
+2、在终端运行python test.py
+3、运行pyhton test1.py
+4、调用决策树，compute_features(adc_buf, features);，int prediction = decision_tree_predict(features);

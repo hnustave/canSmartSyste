@@ -1,0 +1,15 @@
+..\..\output\event_groups.o: ..\..\freertos\src\event_groups.c
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\event_groups.o: ..\..\freertos\inc\FreeRTOS.h
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\event_groups.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\event_groups.o: ..\..\freertos\FreeRTOSConfig.h
+..\..\output\event_groups.o: ..\..\freertos\inc\projdefs.h
+..\..\output\event_groups.o: ..\..\freertos\inc\portable.h
+..\..\output\event_groups.o: ..\..\freertos\inc\deprecated_definitions.h
+..\..\output\event_groups.o: ..\..\freertos\port\portmacro.h
+..\..\output\event_groups.o: ..\..\freertos\inc\mpu_wrappers.h
+..\..\output\event_groups.o: ..\..\freertos\inc\task.h
+..\..\output\event_groups.o: ..\..\freertos\inc\list.h
+..\..\output\event_groups.o: ..\..\freertos\inc\timers.h
+..\..\output\event_groups.o: ..\..\freertos\inc\event_groups.h

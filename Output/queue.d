@@ -1,0 +1,15 @@
+..\..\output\queue.o: ..\..\freertos\src\queue.c
+..\..\output\queue.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\queue.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+..\..\output\queue.o: ..\..\freertos\inc\FreeRTOS.h
+..\..\output\queue.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\queue.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\queue.o: ..\..\freertos\FreeRTOSConfig.h
+..\..\output\queue.o: ..\..\freertos\inc\projdefs.h
+..\..\output\queue.o: ..\..\freertos\inc\portable.h
+..\..\output\queue.o: ..\..\freertos\inc\deprecated_definitions.h
+..\..\output\queue.o: ..\..\freertos\port\portmacro.h
+..\..\output\queue.o: ..\..\freertos\inc\mpu_wrappers.h
+..\..\output\queue.o: ..\..\freertos\inc\task.h
+..\..\output\queue.o: ..\..\freertos\inc\list.h
+..\..\output\queue.o: ..\..\freertos\inc\queue.h

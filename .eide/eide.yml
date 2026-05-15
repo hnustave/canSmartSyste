@@ -1,0 +1,304 @@
+version: "4.1"
+name: HAL_2_SegLED
+type: ARM
+deviceName: STM32F103VB
+packDir: .pack/Keil/STM32F1xx_DFP.2.2.0
+srcDirs:
+  - freertos
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: Startup
+      files:
+        - path: Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/arm/startup_stm32f103xb.s
+      folders: []
+    - name: User
+      files:
+        - path: User/main.c
+        - path: Drivers/CMSIS/Device/ST/STM32F1xx/Source/Templates/system_stm32f1xx.c
+        - path: User/stm32f1xx_it.c
+        - path: User/stm32f1xx_hal_conf.h
+        - path: User/TIM2_timer.c
+        - path: User/TIM2_timer.h
+        - path: User/TIM6_timer.c
+        - path: User/TIM6_timer.h
+        - path: User/TIM3_timer.c
+        - path: User/TIM4_timer.c
+        - path: User/TIM1_timer.c
+      folders: []
+    - name: Drivers
+      files: []
+      folders:
+        - name: SYSTEM
+          files:
+            - path: Drivers/SYSTEM/delay/delay.c
+            - path: Drivers/SYSTEM/sys/sys.c
+            - path: Drivers/SYSTEM/usart/usart.c
+          folders: []
+        - name: STM32F1xx_HAL_Driver
+          files:
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c
+            - path: Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c
+          folders: []
+        - name: BSP
+          files:
+            - path: Drivers/BSP/LED/led.c
+            - path: Drivers/BSP/infrared/infrared.c
+            - path: Drivers/BSP/LED/led.h
+            - path: Drivers/BSP/infrared/infrared.h
+            - path: Drivers/BSP/nec_Infrared/nec_Infrared.c
+            - path: Drivers/BSP/nec_Infrared/nec_Infrared.h
+            - path: Drivers/BSP/CAN/myCAN.c
+            - path: Drivers/BSP/CAN/myCAN.h
+            - path: Drivers/BSP/ADC/adc.c
+            - path: Drivers/BSP/ESP8266/myESP8266.c
+            - path: Drivers/BSP/BEEP/BEEP.c
+            - path: Drivers/BSP/KEY/key.c
+            - path: Drivers/BSP/EXTI/exti.c
+            - path: Drivers/BSP/OLED/OLED.c
+            - path: Drivers/BSP/ADC/decision_tree.c
+            - path: Drivers/BSP/OLED/OLED_Font.c
+            - path: Drivers/BSP/RS485/RS485.c
+          folders: []
+    - name: Doc
+      files:
+        - path: readme.txt
+      folders: []
+    - name: freertos
+      files: []
+      folders:
+        - name: inc
+          files:
+            - path: freertos/FreeRTOSConfig.h
+            - path: freertos/inc/croutine.h
+            - path: freertos/inc/deprecated_definitions.h
+            - path: freertos/inc/event_groups.h
+            - path: freertos/inc/FreeRTOS.h
+            - path: freertos/inc/list.h
+            - path: freertos/inc/mpu_prototypes.h
+            - path: freertos/inc/mpu_wrappers.h
+            - path: freertos/inc/portable.h
+            - path: freertos/inc/projdefs.h
+            - path: freertos/inc/queue.h
+            - path: freertos/inc/semphr.h
+            - path: freertos/inc/StackMacros.h
+            - path: freertos/inc/task.h
+            - path: freertos/inc/timers.h
+          folders: []
+        - name: src
+          files:
+            - path: freertos/src/croutine.c
+            - path: freertos/src/event_groups.c
+            - path: freertos/src/list.c
+            - path: freertos/src/queue.c
+            - path: freertos/src/tasks.c
+            - path: freertos/src/timers.c
+          folders: []
+        - name: port
+          files:
+            - path: freertos/port/heap_4.c
+            - path: freertos/port/port.c
+          folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: ad827d207c31dabe03703233e1fd9f69
+targets:
+  HAL_2_SegLED:
+    cppPreprocessAttrs:
+      defineList:
+        - USE_HAL_DRIVER
+        - STM32F103xE
+        - STM32F103_MD
+      incList:
+        - .
+        - Drivers/CMSIS/Device/ST/STM32F1xx/Include
+        - Drivers/STM32F1xx_HAL_Driver/Inc
+        - Drivers/CMSIS/Include
+        - Drivers
+        - User
+        - Middlewares
+        - freertos
+        - freertos/inc
+        - freertos/port
+        - freertos/src
+        - .cmsis/include
+        - Projects/MDK-ARM/RTE/_HAL_2_SegLED
+      libList: []
+    excludeList: []
+    settings: {}
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M3
+        floatingPointHardware: none
+        options:
+          version: 4
+          afterBuildTasks: []
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            C_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-3
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+            ro-base: "0x08000000"
+            rw-base: "0x20000000"
+        scatterFilePath: User/SCRIPT
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x5000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x20000"
+                startAddr: "0x8000000"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: false
+      AC6:
+        archExtensions: ""
+        cpuType: Cortex-M3
+        floatingPointHardware: none
+        options:
+          version: 3
+          afterBuildTasks: []
+          asm-compiler:
+            $use: asm-auto
+            misc-controls: ""
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            language-c: c99
+            language-cpp: c++11
+            link-time-optimization: false
+            optimization: level-0
+          global:
+            output-debug-info: enable
+            use-microLIB: false
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            misc-controls: --diag_suppress=L6329
+            output-format: elf
+        scatterFilePath: <YOUR_SCATTER_FILE>.sct
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x5000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x10000"
+                startAddr: "0x08000000"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+      OpenOCD:
+        baseAddr: "0x08000000"
+        bin: ""
+        interface: cmsis-dap-v1
+        target: stm32f1x
+    uploader: OpenOCD

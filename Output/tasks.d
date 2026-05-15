@@ -1,0 +1,16 @@
+..\..\output\tasks.o: ..\..\freertos\src\tasks.c
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+..\..\output\tasks.o: ..\..\freertos\inc\FreeRTOS.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\tasks.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\tasks.o: ..\..\freertos\FreeRTOSConfig.h
+..\..\output\tasks.o: ..\..\freertos\inc\projdefs.h
+..\..\output\tasks.o: ..\..\freertos\inc\portable.h
+..\..\output\tasks.o: ..\..\freertos\inc\deprecated_definitions.h
+..\..\output\tasks.o: ..\..\freertos\port\portmacro.h
+..\..\output\tasks.o: ..\..\freertos\inc\mpu_wrappers.h
+..\..\output\tasks.o: ..\..\freertos\inc\task.h
+..\..\output\tasks.o: ..\..\freertos\inc\list.h
+..\..\output\tasks.o: ..\..\freertos\inc\timers.h
+..\..\output\tasks.o: ..\..\freertos\inc\StackMacros.h

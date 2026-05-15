@@ -1,0 +1,12 @@
+..\..\output\port.o: ..\..\freertos\port\port.c
+..\..\output\port.o: ..\..\freertos\inc\FreeRTOS.h
+..\..\output\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+..\..\output\port.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\port.o: ..\..\freertos\FreeRTOSConfig.h
+..\..\output\port.o: ..\..\freertos\inc\projdefs.h
+..\..\output\port.o: ..\..\freertos\inc\portable.h
+..\..\output\port.o: ..\..\freertos\inc\deprecated_definitions.h
+..\..\output\port.o: ..\..\freertos\port\portmacro.h
+..\..\output\port.o: ..\..\freertos\inc\mpu_wrappers.h
+..\..\output\port.o: ..\..\freertos\inc\task.h
+..\..\output\port.o: ..\..\freertos\inc\list.h
